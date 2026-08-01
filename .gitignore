@@ -1,0 +1,26 @@
+# Virtual environment — never push this, it's huge and machine-specific
+venv/
+.venv/
+env/
+
+# Python cache files — auto-generated, not needed
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variable files (if you ever add them)
+.env
+*.env
